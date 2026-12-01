@@ -1,0 +1,23 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;background:#faf7fc;color:#2b2430;line-height:1.75}
+a{color:#8a4fb5}
+header.site{background:linear-gradient(135deg,#f3e8fd,#fde8f3);padding:28px 16px 20px;text-align:center}
+header.site h1{margin:0;font-size:1.7rem;letter-spacing:.05em}
+header.site p{margin:6px 0 0;color:#6b5a78;font-size:.92rem}
+main{max-width:860px;margin:0 auto;padding:20px 16px 48px}
+h2{font-size:1.25rem;border-left:6px solid #b07fd4;padding-left:10px;margin:34px 0 14px}
+h3{font-size:1.05rem;margin:22px 0 8px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.card{display:block;background:#fff;border:1px solid #e7dcf2;border-radius:14px;padding:16px 14px;text-decoration:none;color:#2b2430;box-shadow:0 1px 3px rgba(90,50,130,.06)}
+.card b{display:block;font-size:1.02rem;margin-bottom:4px}
+.card span{font-size:.82rem;color:#7a6a88}
+.card small{display:block;margin-top:6px;color:#a58fc0;font-size:.78rem}
+table.info{width:100%;border-collapse:collapse;background:#fff;border:1px solid #e7dcf2;border-radius:12px;overflow:hidden}
+table.info th,table.info td{padding:10px 12px;border-bottom:1px solid #f0e8f8;text-align:left;vertical-align:top;font-size:.95rem}
+table.info th{width:32%;background:#f7f1fc;color:#5c4670;font-weight:600}
+ul.songs,ul.src{padding-left:1.2em}
+ul.src li{font-size:.88rem;word-break:break-all}
+.backbtn{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;background:#fff;border:1px solid #d9c6ee;color:#8a4fb5;text-decoration:none;font-size:1.2rem;margin-bottom:10px}
+.note{background:#fff8e6;border:1px solid #f0dfa8;border-radius:10px;padding:10px 14px;font-size:.9rem}
+footer{text-align:center;color:#9a8aa8;font-size:.8rem;padding:24px 0 36px}
+.pill{display:inline-block;background:#efe4fa;color:#6d3f99;border-radius:999px;padding:1px 10px;font-size:.78rem;margin-right:6px}
