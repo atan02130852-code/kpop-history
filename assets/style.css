@@ -21,3 +21,22 @@ ul.src li{font-size:.88rem;word-break:break-all}
 .note{background:#fff8e6;border:1px solid #f0dfa8;border-radius:10px;padding:10px 14px;font-size:.9rem}
 footer{text-align:center;color:#9a8aa8;font-size:.8rem;padding:24px 0 36px}
 .pill{display:inline-block;background:#efe4fa;color:#6d3f99;border-radius:999px;padding:1px 10px;font-size:.78rem;margin-right:6px}
+
+/* === card redesign 2026-12-01 === */
+.cards2{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-bottom:8px}
+.gcard{display:block;background:#fff;border-radius:18px;overflow:hidden;text-decoration:none;color:#2b2430;box-shadow:0 2px 10px rgba(90,50,130,.08);border:1px solid #eee3f7}
+.gphoto{display:block;aspect-ratio:4/3;background:linear-gradient(135deg,#e9d8f7,#fbdcef);position:relative}
+.gphoto img{width:100%;height:100%;object-fit:cover;display:block}
+.phname{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-weight:700;color:#8a5fb0;font-size:1.1rem;padding:8px;text-align:center}
+.gmeta{display:block;padding:12px 14px 14px}
+.gmeta b{display:block;font-size:1.05rem;line-height:1.4}
+.gyear{font-size:.85rem;color:#7a6a88}
+.more-btn{display:block;margin:4px auto 18px;background:#fff;border:1px solid #d9c6ee;color:#8a4fb5;border-radius:999px;padding:8px 22px;font-size:.92rem;cursor:pointer}
+.gmain{width:100%;border-radius:16px;display:block}
+.members{display:grid;grid-template-columns:repeat(auto-fill,minmax(108px,1fr));gap:10px}
+.member{background:#fff;border-radius:14px;overflow:hidden;border:1px solid #eee3f7;text-align:center}
+.member img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+.member .mph{aspect-ratio:1;background:linear-gradient(135deg,#e9d8f7,#fbdcef);display:flex;align-items:center;justify-content:center;color:#8a5fb0;font-weight:700}
+.member span{display:block;padding:6px 4px;font-size:.85rem}
+.srclink{font-size:.8rem;color:#7a6a88;margin-top:6px}
+a.mv{display:inline-block;margin-left:8px;background:#f3e8fd;color:#6d3f99;border-radius:999px;padding:0 10px;font-size:.78rem;text-decoration:none}
