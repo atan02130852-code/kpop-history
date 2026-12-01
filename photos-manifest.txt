@@ -1,0 +1,7 @@
+img0.b64 images/members/jewelry-1.jpg
+img1.b64 images/members/jewelry-6.jpg
+img2.b64 images/members/jewelry-7.jpg
+img3.b64 images/members/chakra-1.jpg
+img4.b64 images/members/sugar-4.jpg
+img5.b64 images/members/hellovenus-5.jpg
+img6.b64 images/members/bravegirls-3.jpg
