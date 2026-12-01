@@ -40,3 +40,5 @@ footer{text-align:center;color:#9a8aa8;font-size:.8rem;padding:24px 0 36px}
 .member span{display:block;padding:6px 4px;font-size:.85rem}
 .srclink{font-size:.8rem;color:#7a6a88;margin-top:6px}
 a.mv{display:inline-block;margin-left:8px;background:#f3e8fd;color:#6d3f99;border-radius:999px;padding:0 10px;font-size:.78rem;text-decoration:none}
+
+.cards2[hidden]{display:none}
