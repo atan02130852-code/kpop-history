@@ -1,0 +1,35 @@
+name: Portal photo
+on:
+  push:
+    paths:
+      - photo.b64
+      - photos-manifest.txt
+permissions:
+  contents: write
+jobs:
+  place:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Decode photos
+        run: |
+          if [ -f photo.b64 ]; then
+            TARGET=$(cat photo-path.txt)
+            mkdir -p "$(dirname "$TARGET")"
+            base64 -d photo.b64 > "$TARGET"
+            rm -f photo.b64 photo-path.txt
+          fi
+          if [ -f photos-manifest.txt ]; then
+            while read -r B64 TARGET; do
+              [ -z "$B64" ] && continue
+              mkdir -p "$(dirname "$TARGET")"
+              base64 -d "$B64" > "$TARGET"
+              rm -f "$B64"
+            done < photos-manifest.txt
+            rm -f photos-manifest.txt
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Place portal photos"
+          git push
